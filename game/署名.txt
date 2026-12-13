@@ -1,0 +1,58 @@
+蜀南竹海 · 山水行     本机试玩版
+近景用于艺术化还原，不代表现场通行状态、精确测绘或地理导航。
+Contains modified Copernicus Sentinel data (2026). Sentinel-2 L2A, 48RVS, 2026-05-05. Earth Search / Element 84.
+Elevation data via Mapzen Terrain Tiles, Skadi N28E104 and N28E105. https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+部分位置参考 © OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright （四川提取包由 Geofabrik 提供）
+Poly Haven / red_sandstone_pavement, forest_ground_04 (CC0)
+https://polyhaven.com/a/red_sandstone_pavement
+https://polyhaven.com/a/forest_ground_04
+实景图仅用于建模参考，未作为素材打包入游戏。
+
+0.4 新增材质和天空来自 Poly Haven（CC0）。天空仅作环境光与云层视觉参考。
+https://polyhaven.com/a/rough_linen
+https://polyhaven.com/a/worn_asphalt
+https://polyhaven.com/a/rock_pitted_mossy
+https://polyhaven.com/a/rock_face_03
+https://polyhaven.com/a/brown_mud_leaves_01
+https://polyhaven.com/a/bamboo_wall
+https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky
+游戏近景、绕行及步道为模拟。地图查询仅用于本地距离和误差核对。
+
+0.5 建筑表面新增 Poly Haven 材质（CC0）
+https://polyhaven.com/a/grey_roof_tiles
+https://polyhaven.com/a/grey_plaster_02
+https://polyhaven.com/a/weathered_brown_planks
+外围高程沿用上述两幅 Skadi 数据重新采样，仅用于远眺。
+J 显示 2026 年 12 月 13 日从高德、百度网页读取的导航距离，非实时数据。未引入商业底图或导航折线。
+
+0.6　徒步者及背包基于 Mint 发布的两份 CC0 GLB，经过分区、蒙皮和材质调整。人物为虚拟形象。摄影器材、石狮、门楣细部为程序建模。
+https://mint.gg/free-3d-models/chinese-man-in-casual-clothes
+https://mint.gg/free-3d-models/hiking-backpack
+The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+CMU 02_01, 02_03, 09_01 经 BVH 转换后重定向，仅在应用中附带烘焙姿势。
+https://mocap.cs.cmu.edu/
+https://github.com/tenzin3/human-motion-dataset
+望龙坪参考 C032 现场牌和 OSM 495976159 公路转折推绘。线路与观景台非实测。地图复查只保留数值，未打包导航轨迹。
+
+0.7　徒步者头部采用 Mint 的 East Asian Man Head（CC0），手部网格取自 MakeHuman 的 CC0 基础人体，独立制作手指姿势、面部表情及跟随镜头的动作。
+https://mint.gg/free-3d-models/east-asian-man-head
+https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj
+两条线路在原有资料上参考 OpenStreetMap 公开 GPS 采样分布调整。地图数据 © OpenStreetMap contributors，ODbL。
+https://www.openstreetmap.org/copyright
+https://wiki.openstreetmap.org/wiki/API_v0.6#Get_GPS_points
+J 页小段数据为 2026 年 12 月 13 日 MapKit 取样统计。可能与高德同源。游戏路线、寺门外观和景观均为近似重建，不能用作导航。
+
+0.8　以既有 CC0 人物资源制作发丝、指节和接触阴影数据。外套衣领和衣袖为程序建模。
+永江至西门、竹尖漫步的方向参考公开影像与导航比对。影像仅作校对，未随程序分发。Image sources: Esri, Vantor, Earthstar Geographics and the GIS User Community.
+https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer
+门楼、栏板、红砂岩的参考照片见本地资料库 W80、W81、W82，未将原图作为游戏贴图。
+https://you.m.autohome.com.cn/details/70398
+https://you.m.autohome.com.cn/details/128444
+https://you.m.autohome.com.cn/details/107822
+
+0.9　外套衣摆、织纹、指尖与眉眼细节基于前述 CC0 资源及程序建模。忘忧谷入口、天宝寨、龙吟寺及沿崖石栏对照汽车之家游记 J03、J05，原作只供查证，未作游戏贴图。
+https://club.autohome.com.cn/bbs/thread/4450a12989d66fb1/59852578-1.html
+https://club.autohome.com.cn/bbs/thread/2f92f8a84db38e59/49951832-1.html
+本轮崖壁、寺前登山道与北门连接线参考前述 Esri World Imagery 与 OpenStreetMap 公开采样，仍属推定。旧影像和个别 GPS 点均不足以确认通行条件。
+
+0.10　西大门参照文学城 2024 年游记中明确标为西大门的照片 M21（https://blog.wenxuecity.com/myblog/30014/202407/29640.html）。照片仅用于比对。门楼、停车区、车辆、驾驶舱为程序建模，发动机声音由本地合成。自驾路线为游戏设计，不表示对社会车辆实际开放。

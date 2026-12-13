@@ -1,0 +1,10 @@
+.DS_Store
+*.app/
+game/Zhuhai
+game/.[!.]*
+*.mp4
+node_modules/
+__pycache__/
+game/assets/
+game/Icon.icns
+game/人物制作/来源/
